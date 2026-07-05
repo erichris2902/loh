@@ -1,0 +1,53 @@
+skill_id,name,description,script_name,icon_key,is_active
+SK-0001-1,Shield 1,Reduce el daño físico recibido en 1.,ShieldSkillData,shield_icon,TRUE
+SK-0001-2,Shield 2,Reduce el daño físico recibido en 2.,ShieldSkillData,shield_icon,TRUE
+SK-0001-3,Shield 3,Reduce el daño físico recibido en 3.,ShieldSkillData,shield_icon,TRUE
+SK-0002-1,Cure 1,Al final del turno recupera 1 vida al aliado más dañado.,CureSkillData,cure_icon,TRUE
+SK-0002-2,Cure 2,Al final del turno recupera 2 vida al aliado más dañado.,CureSkillData,cure_icon,TRUE
+SK-0002-3,Cure 3,Al final del turno recupera 3 vida al aliado más dañado.,CureSkillData,cure_icon,TRUE
+SK-0003,Vigilance,Puede golpear unidades de otras líneas si están en rango.,VigilanceSkillData,vigilance_icon,TRUE
+SK-0004-1,Life 1:Dog,Aumenta la vida máxima en 1 de aliados de facción Perro.,LifeSkillData,life_icon,TRUE
+SK-0004-2,Life 1:Dog,Aumenta la vida máxima en 2 de aliados de facción Perro.,LifeSkillData,life_icon,TRUE
+SK-0004-3,Life 1:Dog,Aumenta la vida máxima en 3 de aliados de facción Perro.,LifeSkillData,life_icon,TRUE
+SK-0005,Kings Command,Invoca un perro aleatorio al final de cada turno.,KingsCommandSkillData,kings_command_icon,TRUE
+SK-0006-1,Heroic 1,Cada vez que esta unidad hace daño aumenta su ataque en 1.,HeroicSkillData,heroic_icon,TRUE
+SK-0006-2,Heroic 2,Cada vez que esta unidad hace daño aumenta su ataque en 2.,HeroicSkillData,heroic_icon,TRUE
+SK-0006-3,Heroic 3,Cada vez que esta unidad hace daño aumenta su ataque en 3.,HeroicSkillData,heroic_icon,TRUE
+SK-0007-1,Charge 1,Aumenta ataque en 1 por cada 2 espacios movidos este turno.,ChargeSkillData,charge_icon,TRUE
+SK-0007-2,Charge 2,Aumenta ataque en 2 por cada 2 espacios movidos este turno.,ChargeSkillData,charge_icon,TRUE
+SK-0007-3,Charge 3,Aumenta ataque en 3 por cada 2 espacios movidos este turno.,ChargeSkillData,charge_icon,TRUE
+SK-0008,Dash,Ataca a enemigos detrás del primer objetivo.,DashSkillData,dash_icon,TRUE
+SK-0009,Sunder Armor,Convierte su daño en daño verdadero.,SunderArmorSkillData,sunder_armor_icon,TRUE
+SK-0010,Combat Master,"Doble daño contra unidades voladoras, arqueras, con Shield o Wall.",CombatMasterSkillData,combat_master_icon,TRUE
+SK-0011,Counterattack,Devuelve el ataque si el enemigo está en rango.,CounterattackSkillData,counterattack_icon,TRUE
+SK-0012,First Strike,Ataca primero si el enemigo está en rango.,FirstStrikeSkillData,first_strike_icon,TRUE
+SK-0013,Wall,No se puede mover.,WallSkillData,wall_icon,TRUE
+SK-0014,Negates Flight,Las unidades voladoras no pueden pasar por encima de esta unidad.,NegatesFlightSkillData,negates_flight_icon,TRUE
+SK-0015,Whirlwhind,"Ataca unidades a 1 espacio, incluso en otras líneas.",WhirlwindSkillData,whirlwind_icon,TRUE
+SK-0016-1,Retaliate 1,"Cuando recibe ataque melee, el atacante sufre 1 daño.",RetaliateSkillData,retaliate_icon,TRUE
+SK-0016-2,Retaliate 2,"Cuando recibe ataque melee, el atacante sufre 2 daño.",RetaliateSkillData,retaliate_icon,TRUE
+SK-0016-3,Retaliate 3,"Cuando recibe ataque melee, el atacante sufre 3 daño.",RetaliateSkillData,retaliate_icon,TRUE
+SK-0017,Hurricane,Ataca unidades cercanas y las empuja 3 espacios hacia atrás.,HurricaneSkillData,hurricane_icon,TRUE
+SK-0018,Flight,Puede pasar por encima de unidades enemigas.,FlightSkillData,flight_icon,TRUE
+SK-0004-2,Life 1:Dog,Aumenta la vida máxima en 2 de aliados de facción Perro.,LifeSkillData,life_icon,TRUE
+SK-0004-3,Life 1:Dog,Aumenta la vida máxima en 3 de aliados de facción Perro.,LifeSkillData,life_icon,TRUE
+SK-0005,Kings Command,Invoca un perro aleatorio al final de cada turno.,KingsCommandSkillData,kings_command_icon,TRUE
+SK-0006-1,Heroic 1,Cada vez que esta unidad hace daño aumenta su ataque en 1.,HeroicSkillData,heroic_icon,TRUE
+SK-0006-2,Heroic 2,Cada vez que esta unidad hace daño aumenta su ataque en 2.,HeroicSkillData,heroic_icon,TRUE
+SK-0006-3,Heroic 3,Cada vez que esta unidad hace daño aumenta su ataque en 3.,HeroicSkillData,heroic_icon,TRUE
+SK-0007-1,Charge 1,Aumenta ataque en 1 por cada 2 espacios movidos este turno.,ChargeSkillData,charge_icon,TRUE
+SK-0007-2,Charge 2,Aumenta ataque en 2 por cada 2 espacios movidos este turno.,ChargeSkillData,charge_icon,TRUE
+SK-0007-3,Charge 3,Aumenta ataque en 3 por cada 2 espacios movidos este turno.,ChargeSkillData,charge_icon,TRUE
+SK-0008,Dash,Ataca a enemigos detrás del primer objetivo.,DashSkillData,dash_icon,TRUE
+SK-0009,Sunder Armor,Convierte su daño en daño verdadero.,SunderArmorSkillData,sunder_armor_icon,TRUE
+SK-0010,Combat Master,"Doble daño contra unidades voladoras, arqueras, con Shield o Wall.",CombatMasterSkillData,combat_master_icon,TRUE
+SK-0011,Counterattack,Devuelve el ataque si el enemigo está en rango.,CounterattackSkillData,counterattack_icon,TRUE
+SK-0012,First Strike,Ataca primero si el enemigo está en rango.,FirstStrikeSkillData,first_strike_icon,TRUE
+SK-0013,Wall,No se puede mover.,WallSkillData,wall_icon,TRUE
+SK-0014,Negates Flight,Las unidades voladoras no pueden pasar por encima de esta unidad.,NegatesFlightSkillData,negates_flight_icon,TRUE
+SK-0015,Whirlwhind,"Ataca unidades a 1 espacio, incluso en otras líneas.",WhirlwindSkillData,whirlwind_icon,TRUE
+SK-0016-1,Retaliate 1,"Cuando recibe ataque melee, el atacante sufre 1 daño.",RetaliateSkillData,retaliate_icon,TRUE
+SK-0016-2,Retaliate 2,"Cuando recibe ataque melee, el atacante sufre 2 daño.",RetaliateSkillData,retaliate_icon,TRUE
+SK-0016-3,Retaliate 3,"Cuando recibe ataque melee, el atacante sufre 3 daño.",RetaliateSkillData,retaliate_icon,TRUE
+SK-0017,Hurricane,Ataca unidades cercanas y las empuja 3 espacios hacia atrás.,HurricaneSkillData,hurricane_icon,TRUE
+SK-0018,Flight,Puede pasar por encima de unidades enemigas.,FlightSkillData,flight_icon,TRUE

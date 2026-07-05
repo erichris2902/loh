@@ -1,0 +1,7 @@
+faction_id,name,description,is_active
+CAT,Gatos,Ecos felinos mágicos.,TRUE
+DOG,Perros,Ecos caninos resistentes.,TRUE
+AXOLOTL,Ajolotes,Ecos de curación y soporte.,TRUE
+BIRD,Pájaros,Ecos ágiles y de rango.,TRUE
+FOX,Zorros,Ecos veloces y astutos.,TRUE
+NONE,Sin facción,,TRUE

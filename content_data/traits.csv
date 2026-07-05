@@ -1,0 +1,3 @@
+trait_id,name,description,is_active
+FLYING,Flying,Puede volar por encima de enemigos.,TRUE
+ARCHER,Archer,Unidad especializada en ataques a distancia.,TRUE

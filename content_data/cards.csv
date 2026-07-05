@@ -1,0 +1,24 @@
+card_id,display_name,description,card_type,rarity,required_class_id,faction_id,cooldown,damage_type,attack,health,movement_speed,attack_range,traits,skills,artwork_key,icon_key,is_active
+1,"Alden, Guardián del Puente","""Jamás retrocedió mientras alguien siguiera detrás de él.""",Unit,Common,,Dog,1,Physic,1,7,2,1,Warrior,Shield 1,,,TRUE
+2,"Sir Rowan, Escudo del Alba","""Curar también era una forma de luchar.""",Unit,Uncommon,,Dog,2,Physic,2,5,2,1,Warrior,"Vigilance, Cure 2",,,TRUE
+3,"Bram, Escudero Impaciente","""Algún día protegeré a alguien como ellos me protegieron a mí.""",Unit,Common,,Dog,1,Physic,3,5,2,1,Warrior,Vigilance,,,TRUE
+4,"Durgan, El Muro Gris","""Si el enemigo desea pasar... primero tendrá que mover una montaña.""",Unit,Common,,Dog,3,Physic,2,11,2,1,Warrior,Shield 2,,,TRUE
+5,Capitana Lyra,"""El verdadero líder siempre camina al frente.""",Unit,Uncommon,,Dog,4,Physic,3,11,2,1,Warrior,Shield 3,,,TRUE
+6,Comandante Garrick,"""Cada soldado bajo mi estandarte regresará a casa.""",Unit,Epic,,Dog,6,Physic,1,11,2,1,Warrior,"Vigilance, Cure 2, Life 3: Dogs",,,TRUE
+7,Templario Cedric,"""La disciplina mantiene firme al cuerpo. La compasión mantiene firme al corazón.""",Unit,Uncommon,,Dog,4,Physic,3,7,2,1,Warrior,"Vigilance, Shield 1, Cure 1",,,TRUE
+8,Rey Edmund IV,"""Un reino no pertenece al rey. El rey pertenece al reino.""",Unit,Legendary,,Dog,8,Physic,4,20,2,1,Warrior,Kings command,,,TRUE
+9,Scout Finn,"""Siempre veía el peligro antes que los demás.""",Unit,Common,,Dog,1,Physic,2,9,4,1,Cavalry,,,,TRUE
+10,"Jara, Jinete del Río","""Ningún mensaje llegaba tarde mientras ella cabalgara.""",Unit,Common,,Dog,1,Physic,3,6,4,1,Cavalry,,,,TRUE
+11,"Hugo, Portaestandarte","""Mientras el estandarte siguiera en pie... nadie se rendiría.""",Unit,Uncommon,,Dog,2,Physic,1,7,4,1,Cavalry,Heroic 2,,,TRUE
+12,Sir Duncan,"""Su primera carga siempre decidía la batalla.""",Unit,Uncommon,,Dog,4,Physic,4,8,4,1,Cavalry,Charge 1,,,TRUE
+13,"Helga, Cabalgavientos","""El enemigo juraba haber visto solamente una sombra.""",Unit,Epic,,Dog,5,Physic,3,13,4,1,Cavalry,"Dash, Charge 1",,,TRUE
+14,Mariscal Roland,"""No lideraba la caballería. Era la caballería.""",Unit,Legendary,,Dog,7,Physic,5,21,4,1,Cavalry,"Sunder Armor, Combat Master",,,TRUE
+15,"Tarek, Hurón Espadachín","""No peleaba por honor. Peleaba por pagar la cena.""",Unit,Common,,Dog,1,Physic,3,7,2,1,Mercenary,,,,TRUE
+16,"Bruna, Osa Guardaespaldas","""Golpéame una vez. No tendrás una segunda oportunidad.""",Unit,Uncommon,,Dog,4,Physic,2,14,2,1,Mercenary,Counterattack,,,TRUE
+17,"Nix, Gata Duelista","""La mejor defensa era terminar el duelo antes del segundo golpe.""",Unit,Common,,Dog,2,Physic,5,4,2,1,Mercenary,,,,TRUE
+18,"Orso, Carnero Demoledor","""Abría puertas... aunque no existieran.""",Unit,Uncommon,,Dog,4,Physic,6,8,2,1,Mercenary,,,,TRUE
+19,"Bjorn, Oso de las Mil Batallas","""Las cicatrices también cuentan historias.""",Unit,Legendary,,Dog,5,Physic,1,17,2,1,Mercenary,"Sunder armor, first strike, Hurricane",,,TRUE
+20,"Koda, Hacha Torbellino","""Cuando comenzaba a girar... nadie quería estar cerca.""",Unit,Epic,,Dog,7,Physic,2,15,2,1,Mercenary,"Whirlwind, sunder armor, Heroic 1",,,TRUE
+21,Bastión de Greywatch,"""Jamás fue conquistado.""",Unit,Epic,,Dog,5,Physic,0,19,0,0,Wall,"Wall, Negates Flight",,,TRUE
+22,Muralla de Roblealto,"""Cada piedra fue colocada por alguien que esperaba nunca tener que luchar.""",Unit,Uncommon,,Dog,2,Physic,0,12,0,0,Wall,"Wall, retaliate 1",,,TRUE
+23,Fortaleza Corazón de Hierro,"""El último refugio de quienes aún conservaban esperanza.""",Unit,Legendary,,Dog,5,Physic,0,14,0,0,Wall,"Wall, Life 3: Dogs",,,TRUE

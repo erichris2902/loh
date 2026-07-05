@@ -1,0 +1,6 @@
+class_id,name,description,is_active
+CAT_MAGE,Gato Mago,Especialista en magia y hechizos.,TRUE
+DOG_WARRIOR,Perro Guerrero,Especialista en combate cuerpo a cuerpo.,TRUE
+AXOLOTL_PRIEST,Ajolote Priest,Especialista en curación y apoyo.,TRUE
+BIRD_ARCHER,Pájaro Arquero,Especialista en ataques a distancia.,TRUE
+FOX_ASSASSIN,Zorro Asesino,Especialista en eliminar enemigos rápidamente.,TRUE
